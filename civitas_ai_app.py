@@ -15,7 +15,7 @@ client = Groq(api_key=GROQ_API_KEY)
 
 # Unified AI call
 
-def call_agent(prompt: str, model="llama-3.1-8b-instant") -> str:
+def call_agent(prompt: str, model="openai/gpt-oss-120b") -> str:
     try:
         response = client.chat.completions.create(
             model=model,
